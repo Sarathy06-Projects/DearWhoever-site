@@ -148,6 +148,11 @@ function Hero() {
         <span>for whoever finds this</span>
         <span className="hero-note-mark">♡</span>
       </div>
+      <div className="hero-postmark" aria-hidden="true">
+        <span>DEAR WHOEVER</span>
+        <b>✳</b>
+        <i>FOUND IN THE WILD</i>
+      </div>
       <div className="hero-index"><span>01</span><span className="index-line" /><span>09</span></div>
       <p className="hero-bottom-note">Somewhere, something is waiting.</p>
     </section>
@@ -398,11 +403,18 @@ function Gallery() {
             key={message.text}
           >
             <span className="message-corner">✳</span>
+            <span className="message-clip" aria-hidden="true" />
             <p>{message.text}</p>
             <span className="message-sign">{message.sign}</span>
             <span className="message-index">0{index + 1}</span>
           </Reveal>
         ))}
+        <span className="gallery-annotation" aria-hidden="true">
+          little notes,<br />big places
+          <svg viewBox="0 0 96 40" fill="none">
+            <path d="M3 8c25 1 43 7 59 17 10 6 18 7 29 6M81 22l10 9-13 3" />
+          </svg>
+        </span>
         <p className="gallery-footnote">Every message starts with a person.<br />Every find starts with a place.</p>
       </div>
     </section>
