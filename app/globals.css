@@ -208,65 +208,6 @@ a:hover .arrow { transform: translate(3px, -2px); }
   line-height: 1.8;
 }
 .hero-actions { display: flex; align-items: center; gap: 28px; margin-left: 5px; }
-.hero-note {
-  position: absolute;
-  right: 12.5%;
-  bottom: 17%;
-  display: flex;
-  width: 148px;
-  height: 98px;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  gap: 12px;
-  color: #666451;
-  background: #efebd8;
-  box-shadow: 0 12px 40px rgba(0,0,0,.2);
-  font-family: var(--serif);
-  font-size: 12px;
-  font-style: italic;
-  transform: rotate(-7deg);
-}
-.hero-note::before {
-  position: absolute;
-  top: -8px;
-  left: 50%;
-  width: 52px;
-  height: 17px;
-  background: rgba(232,214,208,.88);
-  content: "";
-  transform: translateX(-50%) rotate(5deg);
-}
-.hero-note::after {
-  position: absolute;
-  right: 12px;
-  bottom: 8px;
-  left: 12px;
-  height: 1px;
-  background: rgba(99,93,76,.18);
-  content: "";
-}
-.hero-note-mark { font-size: 17px; }
-.hero-postmark {
-  position: absolute;
-  top: 20%;
-  right: 13%;
-  display: flex;
-  width: 100px;
-  height: 100px;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  gap: 5px;
-  border: 1px solid rgba(255,255,255,.62);
-  border-radius: 50%;
-  color: rgba(255,255,255,.84);
-  outline: 1px dashed rgba(255,255,255,.42);
-  outline-offset: 5px;
-  transform: rotate(12deg);
-}
-.hero-postmark span, .hero-postmark i { font-size: 6px; font-style: normal; letter-spacing: .16em; }
-.hero-postmark b { font-family: var(--serif); font-size: 29px; font-weight: 400; line-height: .9; }
 .hero-index {
   position: absolute;
   right: 6.1%;
@@ -682,11 +623,6 @@ a:hover .arrow { transform: translate(3px, -2px); }
   .hero-description { max-width: 315px; margin: 20px 0 23px 2px; font-size: 12px; }
   .hero-actions { align-items: flex-start; flex-direction: column; gap: 18px; margin-left: 2px; }
   .button { min-height: 49px; gap: 20px; padding: 0 17px; font-size: 10px; }
-  .hero-note { top: 17%; right: 8%; bottom: auto; width: 111px; height: 73px; gap: 5px; font-size: 9px; }
-  .hero-note-mark { font-size: 13px; }
-  .hero-postmark { top: 28%; right: 9%; width: 69px; height: 69px; gap: 3px; outline-offset: 3px; }
-  .hero-postmark span, .hero-postmark i { font-size: 4px; }
-  .hero-postmark b { font-size: 21px; }
   .hero-index { right: 7%; bottom: 5%; }
   .hero-bottom-note { bottom: 4.5%; left: 7%; font-size: 8px; }
   .what-if { display: flex; min-height: auto; flex-direction: column; align-items: stretch; gap: 38px; padding: 93px 7% 85px; background-image: repeating-linear-gradient(0deg, rgba(255,255,255,.012) 0, rgba(255,255,255,.012) 1px, transparent 1px, transparent 5px); }
@@ -815,14 +751,6 @@ a:hover .arrow { transform: translate(3px, -2px); }
 .hero-actions { gap: 34px; }
 .button { min-height: 56px; padding-inline: 23px; font-size: 12px; }
 .text-link { font-size: 12px; }
-.hero-note {
-  border: 1px solid rgba(86,78,62,.13);
-  background-color: #efebd8;
-  background-image: repeating-linear-gradient(0deg, rgba(98,88,66,.035) 0, rgba(98,88,66,.035) 1px, transparent 1px, transparent 4px);
-  box-shadow: 0 8px 26px rgba(0,0,0,.2), 0 2px 3px rgba(0,0,0,.12);
-  transform: rotate(-3deg);
-}
-.hero-note::before { opacity: .7; }
 
 .eyebrow { font-size: 10px; letter-spacing: .16em; }
 .body-copy { font-size: 15px; line-height: 1.8; }
@@ -1110,8 +1038,6 @@ a:focus-visible, button:focus-visible {
   .hero-actions { gap: 18px; }
   .button { min-height: 52px; font-size: 11px; }
   .text-link { font-size: 11px; }
-  .hero-note { top: 16%; right: 9%; width: 116px; height: 78px; font-size: 10px; }
-  .hero-postmark { top: 29%; right: 10%; }
   .hero-index { bottom: 4%; }
   .hero-bottom-note { bottom: 3.8%; }
   .what-if { display: flex; flex-direction: column; gap: 34px; padding: var(--section-space) var(--gutter); }
@@ -1221,8 +1147,6 @@ a:focus-visible, button:focus-visible {
 }
 
 @media (max-width: 380px) {
-  .hero-note { top: 14%; right: 7%; width: 105px; height: 70px; }
-  .hero-postmark { top: 27%; right: 8%; width: 62px; height: 62px; }
   .message { padding-inline: 15px; }
   .message p { font-size: 16px; }
   .manifesto h2 { font-size: clamp(34px, 10.6vw, 40px); }

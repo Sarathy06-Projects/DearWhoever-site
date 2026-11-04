@@ -144,15 +144,6 @@ function Hero() {
           </a>
         </div>
       </motion.div>
-      <div className="hero-note" aria-hidden="true">
-        <span>for whoever finds this</span>
-        <span className="hero-note-mark">♡</span>
-      </div>
-      <div className="hero-postmark" aria-hidden="true">
-        <span>DEAR WHOEVER</span>
-        <b>✳</b>
-        <i>FOUND IN THE WILD</i>
-      </div>
       <div className="hero-index"><span>01</span><span className="index-line" /><span>09</span></div>
       <p className="hero-bottom-note">Somewhere, something is waiting.</p>
     </section>
