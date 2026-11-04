@@ -130,7 +130,7 @@ function Hero() {
         style={reducedMotion ? undefined : { y: copyY, opacity: copyOpacity }}
       >
         <p className="eyebrow hero-eyebrow">A little piece of you. Somewhere in the world.</p>
-        <h1>The world is full<br />of things left unsaid.</h1>
+        <h1>The world is full<br />of things<br className="hero-mobile-break" />{" "}left unsaid.</h1>
         <p className="hero-description">
           What if you could leave a little piece of yourself somewhere in the
           world — and let a stranger find it?
@@ -415,8 +415,8 @@ function Gallery() {
             <path d="M3 8c25 1 43 7 59 17 10 6 18 7 29 6M81 22l10 9-13 3" />
           </svg>
         </span>
-        <p className="gallery-footnote">Every message starts with a person.<br />Every find starts with a place.</p>
       </div>
+      <p className="gallery-footnote">Every message starts with a person.<br />Every find starts with a place.</p>
     </section>
   );
 }
