@@ -20,6 +20,7 @@ const photos = {
   end:
     "https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?auto=format&fit=crop&w=2400&q=88"
 };
+const destinationUrl = "https://dearwhoever.vercel.app/";
 
 const appear = {
   hidden: { opacity: 0, y: 28 },
@@ -91,7 +92,7 @@ function Navigation() {
       <nav className={menuOpen ? "nav-links nav-links--open" : "nav-links"}>
         <a href="#story" onClick={() => setMenuOpen(false)}>The idea</a>
         <a href="#how" onClick={() => setMenuOpen(false)}>How it works</a>
-        <a className="nav-cta" href="#begin" onClick={() => setMenuOpen(false)}>
+        <a className="nav-cta" href={destinationUrl} onClick={() => setMenuOpen(false)}>
           Leave a message <Arrow diagonal />
         </a>
       </nav>
@@ -135,7 +136,7 @@ function Hero() {
           world — and let a stranger find it?
         </p>
         <div className="hero-actions">
-          <a className="button button--light" href="#begin">
+          <a className="button button--light" href={destinationUrl}>
             Leave something behind <Arrow diagonal />
           </a>
           <a className="text-link text-link--light" href="#story">
@@ -456,7 +457,7 @@ function Finale() {
         <p className="eyebrow eyebrow--light">YOUR SOMEWHERE IS OUT THERE</p>
         <h2>Leave a little<br />something for<br /><em>someone.</em></h2>
         <p>You might never know who finds it.<br />That&apos;s the beautiful part.</p>
-        <a className="button button--light" href="mailto:hello@dearwhoever.world?subject=I%20have%20a%20message%20to%20leave">
+        <a className="button button--light" href={destinationUrl}>
           Find your somewhere <Arrow diagonal />
         </a>
       </Reveal>
