@@ -20,7 +20,7 @@ const photos = {
   end:
     "https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?auto=format&fit=crop&w=2400&q=88"
 };
-const destinationUrl = "https://dearwhoever.vercel.app/";
+const destinationUrl = "https://dearwhoever.resonance.org.in/";
 
 const appear = {
   hidden: { opacity: 0, y: 28 },
